@@ -1,14 +1,14 @@
 Welcome to the thequakedungeon process journal!
 
 # WEEK 1 (10/1/20)(PAGE SETUP)
-SETUP THE PROJECT PAGE FOR THE DIAMOND DUNGEON MAP. THIS IS AN ITERATIVE PROCESS ON HOW I WILL BE DEVELOPING THIS MAP.
+Setup the project page for The Diamond Dungeon Quake Map. This is an iterative process on how I will be developing this map.
 
 # WEEK 2 (10/08/20)(PHASE 1: MAP SKETCH)
 
 ***
-THIS WEEK, I WENT AND DESIGN A FIRST VERSION OF THE DIAMOND DUNGEON MAP ON PAPER. THE GOAL I HAD IN MIND WITH THIS FIRST VERSION WAS TO PRESENT TO A FIRST DRAFT HOW THE CORE AREA, THE DIAMOND, SHOULD BE USED IN THIS LEVEL. BOTH PLAYER GOES DOWN A FLIGHT OF STAIRS FROM THEIR SPAWN POINTS AND THE ROOMS THAT DIRECTLY COME AFTER HOUSES THEIR TEAM'S WEAPONS. I'M NOT SURE WHAT WEAPONS WILL BE IN THERE, BUT THOUGHT TIME AND EXPERIMENTATION THERE WILL AN ASSORTMENT OF WEAPONS THAT COMPLEMENTS THE MAP'S DESIGN AND BALANCES OUT THE GAME PLAY. 
+This week, I went and design a first version of the diamond dungeon map on paper. The goal I had in mind with this first version was to present to a first draft how the core area, the diamond, should be used in this level. Both player goes down a flight of stairs from their spawn points and the rooms that directly come after houses their team's weapons. I'm not sure what weapons will be in there, but thought time and experimentation there will an assortment of weapons that complements the map's design and balances out the game play. 
 
-THE TWO SIDE MAPS AND WIDE HALLWAYS LEADING TO IT WILL LEAD TO THE MOST CONFLICT BECAUSE THATS WHERE MOST PLAYERS WILL INTERVENE WITH EACH OTHER.
+The two side maps and wide hallways leading to it will lead to the most conflict because that's where most players will intervene with each other.
 
 ***
 
@@ -18,7 +18,7 @@ IMAGE OF MAP LAYOUT
 # WEEK 3 (10/17/20) (NEW MAP SKETCH AND 1ST EVER PROTOTYPE MAP)
 
 ***
-THIS WEEK, I MADE A SECOND ITERATION OF THE DIAMOND DUNGEON MAP. I CHANGED THE LAYOUT OF THE LEVEL TO BE USED IN A DEATHMATCH MODE RATHER THAN A TEAM DEATHMATCH SETTING. THERE ARE 3 FLOORS OF THE MAP(THIRD FLOOR HAS NOT BEEN MADE YET). THE BASEMENT FLOOR HOLDS ARMOR, THE MAIN FLOOR HOLDS SPAWNS AND WEAPONS WITH INTERCONNECTING PATHWAYS.
+This week, I made a second iteration of the diamond dungeon map. I changed the layout of the level to be used in a deathmatch mode rather than a team deathmatch setting. There are 3 floors of the map(third floor has not been made yet). The basement floor holds armor, the main floor holds spawns and weapons with interconnecting pathways.
 
 ***
 IMAGE OF MAP LAYOUT
