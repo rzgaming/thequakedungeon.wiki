@@ -27,4 +27,5 @@ IMAGE OF MAP LAYOUT
 THIS MAP IS A BLOCKOUT/ALPHA OF THE FULL MAP THE MAP DESIGN MAY CHANGE OVER TIME. YOU CAN PLAY THIS MAP VIA [DOWNLOAD LINK](https://github.com/rzgaming/thequakedungeon/blob/main/thediamonddunegon.bsp)
 
 VIDEO OVERVIEW OF THE LEVEL IN ITS CURRENT STATE:
-[![Youtube Thumbnail](https://yt-embed.herokuapp.com/embed?v=LmhbAIj6Mpc](https://youtu.be/LmhbAIj6Mpc)
+
+[![Youtube Thumbnail](https://yt-embed.herokuapp.com/embed?v=LmhbAIj6Mpc)](https://youtu.be/LmhbAIj6Mpc)
