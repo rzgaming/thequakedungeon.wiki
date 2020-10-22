@@ -24,8 +24,22 @@ This week, I made a second iteration of the diamond dungeon map. I changed the l
 IMAGE OF MAP LAYOUT
 [V2 of Map](https://github.com/rzgaming/thequakedungeon/blob/main/thumbnail.jpg)
 
-THIS MAP IS A BLOCKOUT/ALPHA OF THE FULL MAP THE MAP DESIGN MAY CHANGE OVER TIME. YOU CAN PLAY THIS MAP VIA [DOWNLOAD LINK](https://github.com/rzgaming/thequakedungeon/blob/main/thediamonddunegon.bsp)
+*THIS MAP IS A BLOCKOUT/ALPHA OF THE FULL MAP THE MAP DESIGN MAY CHANGE OVER TIME. YOU CAN PLAY THIS MAP VIA [DOWNLOAD LINK](https://github.com/rzgaming/thequakedungeon/blob/main/thediamonddunegon.bsp)
 
 VIDEO OVERVIEW OF THE LEVEL IN ITS CURRENT STATE:
 
 [![Youtube Thumbnail](https://yt-embed.herokuapp.com/embed?v=LmhbAIj6Mpc)](https://youtu.be/LmhbAIj6Mpc)
+
+# WEEK 4 (10/22/20) (PROTOTYPE TOUCH-UPS AND ISSUES RESOLVED)
+
+***
+This week, I've received verbal feedback on the map that I was making and most people encounter an issue with the lighting of the level, rendering it unplayable. Thank you to those who play tested it and addressed this issue to me. The lights have been removed for the time being so the map is completely visible so any one can traverse through it easily and efficiently. 
+
+The design of the level layout, I added support pillars to the spawning rooms and the small basement area. In architecture, even stemming back to other time periods, establishing a foundation and support beams are crucial to keeping a building or structure sturdy. I added support pillars given that this an underground dungeon and since the players are underground and in mines, they need support beams to keep the caves sturdy to allow the miners to mine with less fear of the area caving in. This also applies to the dungeon.  
+
+I also have added some changes to the level layout in addition to the weapon and item placement. I originally wanted to add rockets to most of the rooms but I had realized the rockets were naturally too overpowered and I felt that might harm the multiplayer experience due to the size of the map. I exchange them for multiple variants of weapons in each room and placed the rockets on the basement floor.
+
+*Note: This version of the build won't be available once the lighting or texturing has been implemented.
+
+***
+Image of in-editor screenshot:![Alt text](https://github.com/rzgaming/thequakedungeon/blob/main/Capture19.PNG?raw=true)
