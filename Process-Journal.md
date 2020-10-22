@@ -38,7 +38,9 @@ The design of the level layout, I added support pillars to the spawning rooms an
 
 I also have added some changes to the level layout in addition to the weapon and item placement. I originally wanted to add rockets to most of the rooms but I had realized the rockets were naturally too overpowered and I felt that might harm the multiplayer experience due to the size of the map. I exchange them for multiple variants of weapons in each room and placed the rockets on the basement floor.
 
-*Note: This version of the build won't be available once the lighting or texturing has been implemented.
+*Note: This version of the build is now playable via the link below.
+
+[Link](https://github.com/rzgaming/thequakedungeon/blob/main/thediamonddunegon.bsp)
 
 ***
 Image of in-editor screenshot:![Alt text](https://github.com/rzgaming/thequakedungeon/blob/main/Capture19.PNG?raw=true)
