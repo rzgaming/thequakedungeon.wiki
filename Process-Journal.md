@@ -21,8 +21,7 @@ IMAGE OF MAP LAYOUT
 This week, I made a second iteration of the diamond dungeon map. I changed the layout of the level to be used in a deathmatch mode rather than a team deathmatch setting. There are 3 floors of the map(third floor has not been made yet). The basement floor holds armor, the main floor holds spawns and weapons with interconnecting pathways.
 
 ***
-IMAGE OF MAP LAYOUT
-[V2 of Map](https://github.com/rzgaming/thequakedungeon/blob/main/thumbnail.jpg)
+![V2 of Map](https://github.com/rzgaming/thequakedungeon/blob/main/thumbnail.jpg?raw=true)
 
 *THIS MAP IS A BLOCKOUT/ALPHA OF THE FULL MAP THE MAP DESIGN MAY CHANGE OVER TIME. YOU CAN PLAY THIS MAP VIA [DOWNLOAD LINK](https://github.com/rzgaming/thequakedungeon/blob/main/thediamonddunegon.bsp)
 
