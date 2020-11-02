@@ -64,4 +64,5 @@ As a result of this issue, after trying to fix it by installing different graphi
 If you know a solution to either these issues, you can let me know in the comments section. Other than those issues on my part, this deathmatch arena is now fully playable is available for download in the link below. In addition, there will be a new video discussing the design of the map more in the depth soon and will be posted below as well.
 
 ***
-[Link](https://github.com/rzgaming/thequakedungeon/blob/main/thediamonddunegon.bsp)
+[![Youtube Thumbnail](https://yt-embed.herokuapp.com/embed?v=HrMNxvRjgt0)](https://www.youtube.com/watch?v=HrMNxvRjgt0)
+[Map Download Link](https://github.com/rzgaming/thequakedungeon/blob/main/thediamonddunegon.bsp)
