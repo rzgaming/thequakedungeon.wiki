@@ -44,3 +44,24 @@ I also have added some changes to the level layout in addition to the weapon and
 
 ***
 Image of in-editor screenshot:![Alt text](https://github.com/rzgaming/thequakedungeon/blob/main/Capture19.PNG?raw=true)
+
+# WEEK 5-6 (11/1/20) (FINAL TOUCH-UPS AND TROUBLE SHOOTING)
+
+***
+During these two weeks of creating The Diamond Dungeon, I have began putting the finishing touches to level design and finally got around to adding lighting. 
+![CaptureLights](https://github.com/rzgaming/thequakedungeon/blob/main/Capture20.PNG?raw=true)
+
+Some changes to the level layout I have done was changing how you can access the rockets on the upper-cross walk. Previously, that area was impossible to access using the player's base jump height. Now, I made it a tiny bit more easier to get up there but now requires precise jumping in order to now access it. Only those who accomplishes that task will get a reward inside.
+
+A common issue from feedback was the lighting and the inability to move around the map. This is one of the biggest problem I had to face while making this map. I will transparent about this issue, and will disclose that I have been having issues with both Trenchbroom and the version of Quake I was editing on (QuakeSpasm and QuakeSpasm Spiked). A common example of is that I can't fully tell if the lighting is doing its job correctly or if the players can see each other. I eventually found that one of solutions was to add a regular single player spawn in and that fixed the spawning and the lighting issue. However, one issue that I don't I can resolve is test the level for the textures and lighting due to how QuakeSpasm runs on my computer. You can tell the intensity of the light source but graphics wise, you can only Yellow, Green, and Pink colors affecting both the game and the UI itself.
+
+![error](https://github.com/rzgaming/thequakedungeon/blob/main/QuakeSpasm%200.93.2%2011_1_2020%2010_40_21%20PM.png?raw=true)
+
+As a result of this issue, after trying to fix it by installing different graphics drivers, I decided to stick with one color texture to make it more visible for me. Plus, Trenchbroom had a problem loading in the basic wad graphics that came with Quake so I decided, that was the best route to take.
+
+![error](https://github.com/rzgaming/thequakedungeon/blob/main/Capture21.PNG?raw=true)
+
+If you know a solution to either these issues, you can let me know in the comments section. Other than those issues on my part, this deathmatch arena is now fully playable is available for download in the link below. In addition, there will be a new video discussing the design of the map more in the depth soon and will be posted below as well.
+
+***
+[Link](https://github.com/rzgaming/thequakedungeon/blob/main/thediamonddunegon.bsp)
